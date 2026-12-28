@@ -6,6 +6,7 @@ export const profile = {
   email: 'Balaji.td@outlook.com',
   phone: '+91 8374542805',
   linkedin: 'https://www.linkedin.com/in/balaji-p-8b4463b7',
+  github: 'https://github.com/baluroyal8374',
   summary: 'Playwright Automation Test Engineer with 5+ years of experience, including 3+ years of hands-on experience in Playwright Automation Testing, specializing in designing, developing, and maintaining scalable automation frameworks using Playwright with JavaScript/TypeScript.',
   education: 'B.Tech in Information Technology',
   graduationYear: '2016',
@@ -27,4 +28,3 @@ export const experience = [
   { company: 'Humint Global Technologies Pvt. Ltd.', title: 'QA Consultant', dates: 'Nov 2019 – Oct 2021', location: 'Bengaluru, India', points: ['Performed system validation, API testing, and backend verification for Government of Karnataka HRMS applications.', 'Created SOAP UI test cases and SQL validation scripts for data migration pipelines.'] },
 ];
 
-// Add projects, certifications, achievements and social URLs only after Balaji supplies verified details.
